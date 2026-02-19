@@ -1,0 +1,12 @@
+{
+  "experiments": [
+    {
+      "id": "e1a2b3c4-5678-90ab-cdef-1234567890ab",
+      "name": "Титрование кислоты",
+      "duration": 45,
+      "isCompleted": true,
+      "equipment": ["бюретка", "колба Эрленмейера", "индикатор"],
+      "datePerformed": "15/02/2024, 10:30:00"
+    }
+  ]
+}

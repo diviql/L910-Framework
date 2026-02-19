@@ -1,0 +1,12 @@
+{
+  "equipment": [
+    {
+      "id": "f2b3c4d5-6789-01bc-def0-234567890123",
+      "name": "Спектрофотометр",
+      "quantity": 3,
+      "isAvailable": true,
+      "labRooms": ["Лаб-101", "Лаб-205"],
+      "lastCalibration": "01/01/2024"
+    }
+  ]
+}

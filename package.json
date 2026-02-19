@@ -1,0 +1,12 @@
+{
+  "name": "L910-Framework",
+  "version": "1.0.0",
+  "description": "Минималистичный веб-фреймворк для Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["framework", "nodejs", "http"],
+  "author": "",
+  "license": "ISC"
+}
